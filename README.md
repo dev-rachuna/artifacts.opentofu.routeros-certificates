@@ -1,5 +1,7 @@
 # <img src=".gitlab/opentofu.png" alt="opentofu" height="30"/>  routeros-certificates
 
+::include{file=.gitlab/badges.md}
+
 Moduł opentofu do zarządzania certyfikatami routerów ROS.
 
 ## Użycie
